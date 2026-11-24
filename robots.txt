@@ -4,5 +4,6 @@ Allow: /
 Disallow: /pay
 Disallow: /pay-thanks
 Disallow: /api/
+Disallow: /start/
 
 Sitemap: https://soughtafter.design/sitemap.xml

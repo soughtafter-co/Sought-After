@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Rampart Hauling × Sought After Co. | Review &amp; Sign</title>
+<meta name="robots" content="noindex">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32.png">
+<link rel="apple-touch-icon" sizes="180x180" href="/assets/favicon-180.png">
+<link rel="stylesheet" href="/styles.css?v=28">
+<style>
+/* Client signing page. Mobile first. Scoped: .sg- */
+.sg { background: var(--off-white-warm); padding: 1.75rem 0 4rem; min-height: 80vh; }
+.sg .wrap { max-width: 640px; }
+.sg-top h1 { font-size: clamp(2.1rem, 8vw, 3rem); margin-top: 0.5rem; }
+.sg-top p { margin-top: 0.6rem; font-size: 1.05rem; }
+.sg-steps { display: flex; gap: 0.5rem; margin-top: 1.25rem; flex-wrap: wrap; }
+.sg-steps span { display: inline-flex; align-items: center; gap: 0.4rem; background: #FBF9F5; border-radius: 999px; padding: 0.4rem 0.85rem 0.4rem 0.45rem; font-size: 0.85rem; font-weight: 700; box-shadow: 0 3px 10px rgba(39,51,51,0.06); }
+.sg-steps b { width: 22px; height: 22px; border-radius: 50%; background: var(--deep-harbor); color: var(--off-white); font-size: 0.72rem; display: inline-flex; align-items: center; justify-content: center; }
+
+.sg-card { background: #FBF9F5; border-radius: 20px; padding: 1.5rem 1.35rem; margin-top: 1.75rem; box-shadow: 0 8px 22px rgba(39,51,51,0.07); }
+.sg-doc h2 { font-family: var(--font-h); font-size: 1.35rem; margin: 1.75rem 0 0.6rem; }
+.sg-doc h2:first-of-type { margin-top: 1.25rem; }
+.sg-doc .sg-doc-title { font-family: var(--font-h); font-size: 1.6rem; line-height: 1.2; }
+.sg-doc .sg-meta { font-size: 0.85rem; opacity: 0.75; margin-top: 0.3rem; }
+.sg-doc p, .sg-doc li { font-size: 0.97rem; line-height: 1.6; }
+.sg-doc p { margin-top: 0.6rem; }
+.sg-doc ul, .sg-doc ol { margin: 0.5rem 0 0; padding-left: 1.25rem; display: flex; flex-direction: column; gap: 0.45rem; }
+.sg-doc ul { list-style: disc; }
+.sg-doc ol { list-style: decimal; }
+.sg-doc strong { font-weight: 800; }
+.sg-doc a { color: var(--terracotta); font-weight: 700; }
+.sg-table { width: 100%; border-collapse: collapse; margin-top: 0.75rem; font-size: 0.9rem; }
+.sg-table th, .sg-table td { padding: 0.55rem 0.5rem; border-bottom: 1px solid rgba(39,51,51,0.12); text-align: left; vertical-align: top; }
+.sg-table th { font-family: var(--font-h); font-weight: 600; font-size: 0.95rem; }
+.sg-table td:not(:first-child), .sg-table th:not(:first-child) { text-align: center; width: 26%; }
+.sg-yes { color: var(--juniper); font-weight: 800; }
+
+/* Signing */
+.sg-sign { background: var(--deep-harbor); color: var(--off-white); }
+.sg-sign h2 { font-family: var(--font-h); font-size: 1.5rem; color: var(--off-white); }
+.sg-sign > p { color: var(--drift-sand); margin-top: 0.4rem; font-size: 0.95rem; }
+.sg-fields { display: grid; gap: 0.85rem; margin-top: 1.25rem; }
+.sg-field label { display: block; font-size: 0.75rem; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; margin-bottom: 0.35rem; color: var(--drift-sand); }
+.sg-field input { width: 100%; font: inherit; font-size: 16px; padding: 0.85rem 0.95rem; border: 1.5px solid rgba(227,220,210,0.25); border-radius: 12px; background: rgba(255,255,255,0.06); color: var(--off-white); min-height: 50px; }
+.sg-field input::placeholder { color: rgba(227,220,210,0.45); }
+.sg-field input:focus { outline: 2px solid var(--gold); outline-offset: 1px; border-color: transparent; }
+.sg-sigbox { margin-top: 1.25rem; background: #FBF9F5; color: var(--deep-harbor); border-radius: 14px; padding: 1rem 1.1rem 0.8rem; }
+.sg-sigbox small { font-size: 0.7rem; font-weight: 800; letter-spacing: 0.1em; text-transform: uppercase; opacity: 0.6; }
+.sg-sig { font-family: var(--font-h); font-style: italic; font-weight: 400; font-size: clamp(1.8rem, 8vw, 2.4rem); line-height: 1.25; min-height: 3rem; border-bottom: 1.5px solid rgba(39,51,51,0.35); padding: 0.25rem 0; word-break: break-word; }
+.sg-sig.is-empty { color: rgba(39,51,51,0.25); }
+.sg-sigmeta { display: flex; justify-content: space-between; gap: 0.5rem; font-size: 0.8rem; margin-top: 0.4rem; opacity: 0.75; }
+.sg-agree { display: flex; gap: 0.65rem; align-items: flex-start; margin-top: 1.2rem; font-size: 0.92rem; line-height: 1.45; cursor: pointer; color: var(--off-white); }
+.sg-agree input { width: 22px; height: 22px; accent-color: var(--terracotta); flex: none; margin-top: 1px; }
+.sg-sum { margin-top: 1.25rem; border-top: 1px solid rgba(227,220,210,0.18); padding-top: 1rem; display: flex; flex-direction: column; gap: 0.4rem; font-size: 0.95rem; }
+.sg-row { display: flex; justify-content: space-between; gap: 1rem; color: var(--drift-sand); }
+.sg-row.is-today { color: var(--off-white); font-weight: 700; font-size: 1.05rem; }
+.sg-row.is-today span:last-child { font-family: var(--font-h); font-size: 1.6rem; color: var(--gold); line-height: 1; }
+.sg-btn { width: 100%; justify-content: center; margin-top: 1.35rem; border-radius: 999px; background: var(--terracotta); color: #fff; font-size: 0.95rem; padding: 1.2rem 1.5rem; box-shadow: 0 10px 24px rgba(177,116,88,0.35); letter-spacing: 0.05em; border: 0; cursor: pointer; font-weight: 800; display: flex; }
+.sg-btn:hover { background: #9c6249; }
+.sg-btn[disabled] { opacity: 0.6; cursor: wait; }
+.sg-err { color: #F2B8A2; font-weight: 700; margin-top: 0.8rem; min-height: 1.2em; text-align: center; }
+.sg-safe { display: flex; gap: 0.45rem; align-items: center; justify-content: center; font-size: 0.82rem; margin-top: 0.4rem; color: var(--drift-sand); text-align: center; }
+.sg-safe svg { width: 15px; height: 15px; flex: none; }
+.sg-help { text-align: center; font-size: 0.9rem; margin-top: 1.5rem; }
+.sg-help a, .sg-link { color: var(--terracotta); font-weight: 700; background: none; border: 0; font: inherit; cursor: pointer; text-decoration: underline; padding: 0; }
+
+/* Done state */
+.sg-done { text-align: center; }
+.sg-check { width: 84px; height: 84px; border-radius: 50%; background: var(--juniper); color: #fff; display: flex; align-items: center; justify-content: center; margin: 0.5rem auto 1.5rem; animation: sg-pop 0.6s var(--ease) both; }
+.sg-check svg { width: 40px; height: 40px; }
+@keyframes sg-pop { from { transform: scale(0.6); opacity: 0; } to { transform: none; opacity: 1; } }
+.sg-done h1 { font-size: clamp(2.2rem, 7vw, 3.2rem); }
+.sg-done > p { font-size: 1.08rem; margin-top: 0.9rem; }
+.sg-next { text-align: left; }
+.sg-next h2 { font-family: var(--font-h); font-size: 1.3rem; }
+.sg-next ol { margin: 0.75rem 0 0; padding-left: 1.2rem; list-style: decimal; display: flex; flex-direction: column; gap: 0.6rem; }
+.sg-next a { color: var(--terracotta); font-weight: 700; }
+[hidden] { display: none !important; }
+
+/* Signed copy (print) */
+.sg-printsig { display: none; }
+@media print {
+  .site-header, .sg-top, .sg-steps, #sg-form, .sg-help, .sg-done, .no-print { display: none !important; }
+  .sg { background: #fff; padding: 0; }
+  .sg-card { box-shadow: none; padding: 0; margin: 0; }
+  #sg-review { display: block !important; }
+  .sg-printsig { display: block; margin-top: 2rem; border-top: 2px solid #273333; padding-top: 1rem; font-size: 0.95rem; }
+  .sg-printsig .sg-sig { border-bottom: 1px solid #273333; }
+}
+
+@media (min-width: 720px) {
+  .sg { padding: 3rem 0 5rem; }
+  .sg-card { padding: 2.25rem 2.5rem; }
+}
+</style>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="nav-inner">
+    <a href="/" class="logo-lockup" aria-label="Sought After Co. home">
+      <img src="/assets/logos/logo-horizontal-color.svg" alt="Sought After Co." class="logo-img">
+    </a>
+  </div>
+</header>
+
+<main class="sg">
+  <div class="wrap">
+
+    <!-- ===== SIGN VIEW ===== -->
+    <div id="sg-signview">
+      <div class="sg-top">
+        <p class="eyebrow eyebrow-dark">Rampart Hauling × Sought After Co.</p>
+        <h1>Let's make it official, Brian.</h1>
+        <p>Read our agreement, sign with your name, and take care of the start payment. It takes about two minutes.</p>
+        <div class="sg-steps" aria-hidden="true">
+          <span><b>1</b>Review</span><span><b>2</b>Sign</span><span><b>3</b>Pay $1,250</span>
+        </div>
+      </div>
+
+      <section class="sg-card" id="sg-review" aria-label="Agreement">
+        <div class="sg-doc">
+<!--AGREEMENT START-->
+          <h1 class="sg-doc-title">Rampart Hauling × Sought After Co.: 90-Day Working Agreement</h1>
+          <p class="sg-meta">Version 2026-11-24 · Between Brian Hall, Rampart Range Hauling, and John Mulhern, John and Viv Ventures LLC (dba Sought After Co.)</p>
+
+          <p>For the next 90 days, I'll give Rampart a clear message, a new website, a lead system, a Google Business Profile that brings in reviews, and a first round of Meta ads, and we'll measure all of it from day one. Here's exactly what that covers.</p>
+
+          <h2>What we're working toward</h2>
+          <ul>
+            <li><strong>More booked jobs from the leads you already get</strong>, by answering and following up faster and turning more Meta messages into jobs.</li>
+            <li><strong>Showing up on Google</strong> for junk removal in your core towns, with more of your bookings coming from Google over time.</li>
+            <li><strong>A steady flow of new reviews</strong> after every job.</li>
+            <li><strong>More of the bigger jobs</strong>: cleanouts and site clearing, not just single-item pickups.</li>
+            <li><strong>Knowing your numbers</strong>: what a lead and a booked job cost you, reported every month.</li>
+          </ul>
+          <p>These set the direction, not guaranteed numbers. We set your baseline in weeks 1–2 and measure every month against it.</p>
+
+          <h2>What's included</h2>
+          <ol>
+            <li><strong>Message and voice.</strong> A clear story about who Rampart serves and why they should call you, written for the customers you want more of, including the bigger cleanouts and site-clearing jobs.</li>
+            <li><strong>New website.</strong> A rebuilt ramparthauling.com with that message throughout, a page for each core service, starting prices, and an easy way to get a quote by sending a photo. Includes two rounds of changes; anything after that rolls into the monthly plan.</li>
+            <li><strong>Google Business Profile.</strong> Set up or cleaned up with your services, service area, hours and real job photos, so you show up when people search for junk removal on Google Maps. Every customer gets an automatic review request after the job.</li>
+            <li><strong>Lead system.</strong> Every lead lands in one place: I'll connect your existing CRM, or build a simple Google Sheet tracker that shows where each lead stands.</li>
+            <li><strong>Follow-up.</strong> A simple email sequence (3 to 4 messages) for new leads and a check-in to past customers, so fewer quotes go cold.</li>
+            <li><strong>First ads.</strong> One or two landing pages and a Meta ads test with three ad creatives. We keep the winner and cut the rest.</li>
+            <li><strong>Measurement.</strong> In the first two weeks we set your baseline: what a lead and a booked job cost you today. You get a one-page report each month showing what we spent, what we said, and what it brought in.</li>
+          </ol>
+          <p><strong>Not included in the first 90 days:</strong> town-by-town pages for Google, Google Ads, and ongoing content. Those are part of the Grow option below. Want any of them sooner? Grow can start anytime at $1,750/month and replaces the rest of the 90-day management.</p>
+
+          <h2>Timeline</h2>
+          <ol>
+            <li><strong>Weeks 1–2:</strong> message and voice, logins handed over, lead tracker and Google Business Profile set up, baseline numbers.</li>
+            <li><strong>Weeks 2–3:</strong> new site and first landing page go live, follow-up emails and review requests turned on.</li>
+            <li><strong>Weeks 5–6:</strong> Meta ads launch with three creatives.</li>
+            <li><strong>Weeks 7–12:</strong> keep the winning ads, tune the site and follow-up, monthly reports. At day 90 we look at the numbers together and decide what's next.</li>
+          </ol>
+
+          <h2>What I need from you</h2>
+          <ul>
+            <li><strong>Access:</strong> your domain and website logins, and a handoff from your current web agency.</li>
+            <li><strong>Ad account:</strong> a Meta ad account with your card on file. Ad spend goes straight to Meta and isn't part of my fee; we'll set the budget together.</li>
+            <li><strong>Real material:</strong> job photos, your prices, and any reviews or kind words from customers.</li>
+            <li><strong>Fast callbacks:</strong> reply to new leads the same business day, ideally within the hour. It's the biggest factor in what the ads return, and we'll track it.</li>
+          </ul>
+
+          <h2>Investment</h2>
+          <p><strong>$2,500 for the full 90 days</strong>, paid in two parts:</p>
+          <ul>
+            <li>$1,250 to start</li>
+            <li>$1,250 when the new site goes live (we're targeting 1–2 weeks after kickoff)</li>
+          </ul>
+          <p>Meta ad spend is separate and paid directly to Meta.</p>
+
+          <h2>After 90 days</h2>
+          <p>At day 90 we review the numbers together. At the week 2 baseline, we'll agree on the target that decides the next step. From there, there are two ways to keep going:</p>
+          <table class="sg-table">
+            <thead><tr><th></th><th>Keep It Running</th><th>Grow</th></tr></thead>
+            <tbody>
+              <tr><td>Monthly</td><td><strong>$1,000</strong></td><td><strong>$1,750</strong></td></tr>
+              <tr><td>Website care and updates</td><td class="sg-yes">Yes</td><td class="sg-yes">Yes</td></tr>
+              <tr><td>Meta ads managed and improved</td><td class="sg-yes">Yes</td><td class="sg-yes">Yes</td></tr>
+              <tr><td>Follow-up emails and lead tracker</td><td class="sg-yes">Yes</td><td class="sg-yes">Yes</td></tr>
+              <tr><td>Google Business Profile and review requests kept up</td><td class="sg-yes">Yes</td><td class="sg-yes">Yes</td></tr>
+              <tr><td>Monthly one-page report</td><td class="sg-yes">Yes</td><td class="sg-yes">Yes</td></tr>
+              <tr><td>Town-by-town pages so you show up in Google search</td><td></td><td class="sg-yes">Yes</td></tr>
+              <tr><td>Contractor and property manager landing pages</td><td></td><td class="sg-yes">Yes</td></tr>
+              <tr><td>Testing a second ad channel, like Google</td><td></td><td class="sg-yes">Yes</td></tr>
+            </tbody>
+          </table>
+          <p>Both are month to month with 30 days' notice. Ad spend stays separate.</p>
+
+          <h2>Terms</h2>
+          <ul>
+            <li><strong>Payment:</strong> the start payment is due before work begins. The launch payment is due within 7 days of the new site going live.</li>
+            <li><strong>You own it:</strong> your domain, website, content, Google Business Profile and ad accounts stay in Rampart's name. I keep my own templates and tools.</li>
+            <li><strong>Other costs:</strong> ad spend, domain, hosting and any software subscriptions are billed to Rampart directly.</li>
+            <li><strong>No guarantees:</strong> Google and Meta control their platforms, so I can't promise specific rankings or lead counts. I can promise the work above, done well, and honest monthly numbers.</li>
+            <li><strong>Ending early:</strong> either of us can end this with written notice. If you cancel before our kickoff call, I'll refund the start payment in full. Once work has started, payments are non-refundable. If we stop before the site launches, the launch payment isn't owed.</li>
+            <li><strong>Privacy:</strong> I'll keep your business numbers and customer info confidential.</li>
+          </ul>
+
+          <h2>Signing</h2>
+          <p>Brian signs below by typing his full name and checking the box; a typed name counts as a signature. John Mulhern countersigns on behalf of John and Viv Ventures LLC (dba Sought After Co.) when the signed copy is received. These terms work alongside the full terms at <a href="/terms">soughtafter.design/terms</a>. If the two ever differ, this agreement wins.</p>
+<!--AGREEMENT END-->
+          <div class="sg-printsig" aria-hidden="true">
+            <p><strong>Signed electronically by Brian Hall, Rampart Range Hauling</strong></p>
+            <div class="sg-sig" id="sg-print-name"></div>
+            <p id="sg-print-meta"></p>
+          </div>
+        </div>
+      </section>
+
+      <form class="sg-card sg-sign" id="sg-form" novalidate>
+        <h2>Sign the agreement</h2>
+        <p>Type your full name below. That's your signature, the same as signing on paper.</p>
+        <div class="sg-fields">
+          <div class="sg-field">
+            <label for="sg-name">Full name</label>
+            <input id="sg-name" name="name" type="text" autocomplete="name" placeholder="First and last name" required>
+          </div>
+          <div class="sg-field">
+            <label for="sg-email">Email for your receipt and signed copy</label>
+            <input id="sg-email" name="email" type="email" autocomplete="email" value="hello@ramparthauling.com" required>
+          </div>
+        </div>
+
+        <div class="sg-sigbox" aria-live="polite">
+          <small>Signature</small>
+          <div class="sg-sig is-empty" id="sg-sig">Your name</div>
+          <div class="sg-sigmeta"><span>Brian Hall, Rampart Range Hauling</span><span id="sg-date"></span></div>
+        </div>
+
+        <label class="sg-agree">
+          <input type="checkbox" id="sg-agree">
+          <span>I've read the 90-Day Working Agreement above and I'm signing it electronically. My typed name is my signature.</span>
+        </label>
+
+        <div class="sg-sum">
+          <div class="sg-row is-today"><span>Due today</span><span>$1,250</span></div>
+          <div class="sg-row"><span>When the new site goes live</span><span>$1,250</span></div>
+          <div class="sg-row"><span>Total for 90 days</span><span>$2,500</span></div>
+        </div>
+
+        <button class="sg-btn" type="submit" id="sg-btn">Sign &amp; continue to payment →</button>
+        <p class="sg-err" id="sg-err" role="alert"></p>
+        <p class="sg-safe"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="4" y="11" width="16" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg>Secure checkout by Stripe. Your receipt includes the signature record.</p>
+      </form>
+
+      <p class="sg-help">Questions before you sign? Text John at (720) 291-9666 or email <a href="mailto:john@soughtafter.design">john@soughtafter.design</a>.</p>
+    </div>
+
+    <!-- ===== DONE VIEW ===== -->
+    <div class="sg-done" id="sg-doneview" hidden>
+      <div class="sg-check" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5L20 7"/></svg></div>
+      <h1>We're official. Welcome aboard!</h1>
+      <p>Your agreement is signed and your start payment went through. Your receipt, with the signature record on it, is on its way to your inbox.</p>
+      <div class="sg-card sg-next">
+        <h2>What happens next</h2>
+        <ol>
+          <li>Open your <a href="https://drive.google.com/drive/folders/1_FeAVJmV-EhZx9B8R7t8oBhduFxOCHNY" target="_blank" rel="noopener">Rampart home base folder</a> and start with the "Start Here" doc.</li>
+          <li>Drop your best job photos and logo files into the Creative folder.</li>
+          <li>On our kickoff call, have your Porkbun login handy. I'll handle the rest.</li>
+        </ol>
+      </div>
+      <p class="no-print" style="margin-top:1.5rem;font-size:0.95rem;"><button class="sg-link" type="button" id="sg-print">Save a copy of the signed agreement</button></p>
+      <p class="no-print" style="font-size:0.95rem;">Questions? Text John at (720) 291-9666.</p>
+    </div>
+
+  </div>
+</main>
+
+<script>
+(function () {
+  var $ = function (id) { return document.getElementById(id); };
+  var q = new URLSearchParams(location.search);
+  var today = new Date().toLocaleDateString('en-US', { month: 'long', day: 'numeric', year: 'numeric' });
+  $('sg-date').textContent = today;
+
+  function fillPrint(name, when) {
+    $('sg-print-name').textContent = name || '';
+    $('sg-print-meta').textContent = when ? 'Signed ' + when : '';
+  }
+
+  // Back from Stripe after paying.
+  if (q.get('signed') === '1') {
+    $('sg-signview').hidden = true;
+    $('sg-doneview').hidden = false;
+    var saved = {};
+    try { saved = JSON.parse(localStorage.getItem('sg-rampart') || '{}'); } catch (e) {}
+    fillPrint(saved.name, saved.when);
+    $('sg-print').addEventListener('click', function () { window.print(); });
+    return;
+  }
+
+  var nameEl = $('sg-name'), sig = $('sg-sig');
+  nameEl.addEventListener('input', function () {
+    var v = nameEl.value.trim();
+    sig.textContent = v || 'Your name';
+    sig.classList.toggle('is-empty', !v);
+  });
+
+  $('sg-form').addEventListener('submit', function (e) {
+    e.preventDefault();
+    var err = $('sg-err'), btn = $('sg-btn');
+    err.textContent = '';
+    var name = nameEl.value.trim(), email = $('sg-email').value.trim();
+    if (name.length < 3 || name.indexOf(' ') < 0) { err.textContent = 'Please type your full name (first and last).'; nameEl.focus(); return; }
+    if (!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(email)) { err.textContent = 'Please add a valid email.'; $('sg-email').focus(); return; }
+    if (!$('sg-agree').checked) { err.textContent = 'Please check the box to sign.'; $('sg-agree').focus(); return; }
+    var label = btn.textContent;
+    btn.disabled = true; btn.textContent = 'Signing...';
+    fetch('/api/sign', { method: 'POST', headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({ client: 'rampart', name: name, email: email, agree: true }) })
+      .then(function (r) { return r.json(); })
+      .then(function (d) {
+        if (d && d.url) {
+          try { localStorage.setItem('sg-rampart', JSON.stringify({ name: name, when: d.signed_at + ' · ' + d.version })); } catch (x) {}
+          btn.textContent = 'Signed. Opening secure checkout...';
+          location.href = d.url; return;
+        }
+        throw new Error((d && d.error) || 'Something went wrong.');
+      })
+      .catch(function (x) {
+        err.textContent = x.message || 'Something went wrong. Please text John at (720) 291-9666.';
+        btn.disabled = false; btn.textContent = label;
+      });
+  });
+})();
+</script>
+</body>
+</html>
